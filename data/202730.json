@@ -1,7 +1,7 @@
 {
   "term_code": "202730",
   "term_label": "Spring 2027",
-  "scraped_at": "2026-11-22T05:40:08.529212+00:00",
+  "scraped_at": "2026-12-01T01:23:22.476343+00:00",
   "course_count": 738,
   "courses": [
     {
@@ -11924,7 +11924,7 @@
         }
       ],
       "instructor": "Yariana Diaz",
-      "open_seats": "8",
+      "open_seats": "7",
       "max_enrollment": "20",
       "crosslistings": [],
       "seat_reservations": "",
@@ -12451,7 +12451,7 @@
       "seat_reservations": "",
       "description": "This course explores the multitude of music as practiced and listened to among Chinese-identifying communities by closely studying selected genres, musicians, and styles in various temporal and geographical localities. Course contents cover the musical procedures and performance practices of such genres as operas, chamber instrumental music, folk singing, pop and jazz, film and theatrical music, modern concert repertoire, as well as ancient court and ritual music. Prerequisite(s): No prior knowledge of musical instrument, notation, or Chinese languages is assumed",
       "distribution_requirements": "Fine arts",
-      "gen_ed_requirements": "",
+      "gen_ed_requirements": "Internationalism",
       "bookstore_url": "https://macalester.bncollege.com/webapp/wcs/stores/servlet/TBListView?cm_mmc=RI-_-8345-_-1-_-A&catalogId=10001&storeId=89536&termMapping=Y&courseXml=%3C?xml%20version=%271.0%27%20encoding=%27UTF-8%27?%3E%3Ctextbookorder%3E%3Ccourses%3E%3Ccourse%20term=%27202730%27%20dept=%20%27MUSI%27%20num=%27205%27%20sect=%2701%27%20/%3E%3C/courses%3E%3C/textbookorder%3E"
     },
     {

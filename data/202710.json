@@ -1,8 +1,8 @@
 {
   "term_code": "202710",
   "term_label": "Fall 2026",
-  "scraped_at": "2026-11-22T05:39:30.944176+00:00",
-  "course_count": 772,
+  "scraped_at": "2026-12-01T01:22:45.266651+00:00",
+  "course_count": 773,
   "courses": [
     {
       "crn": "10721",
@@ -18579,8 +18579,8 @@
           "room": "THEATR 121"
         }
       ],
-      "instructor": "Mina Kinukawa",
-      "open_seats": "50",
+      "instructor": "Jill Lile",
+      "open_seats": "34",
       "max_enrollment": "50",
       "crosslistings": [],
       "seat_reservations": "",
@@ -18603,8 +18603,8 @@
           "room": "THEATR 121"
         }
       ],
-      "instructor": "Mina Kinukawa",
-      "open_seats": "50",
+      "instructor": "Heidi Rogers",
+      "open_seats": "42",
       "max_enrollment": "50",
       "crosslistings": [],
       "seat_reservations": "",
@@ -18612,6 +18612,30 @@
       "distribution_requirements": "",
       "gen_ed_requirements": "",
       "bookstore_url": "https://macalester.bncollege.com/webapp/wcs/stores/servlet/TBListView?cm_mmc=RI-_-8345-_-1-_-A&catalogId=10001&storeId=89536&termMapping=Y&courseXml=%3C?xml%20version=%271.0%27%20encoding=%27UTF-8%27?%3E%3Ctextbookorder%3E%3Ccourses%3E%3Ccourse%20term=%27202710%27%20dept=%20%27THDA%27%20num=%2780%27%20sect=%2701%27%20/%3E%3C/courses%3E%3C/textbookorder%3E"
+    },
+    {
+      "crn": "11154",
+      "subject": "THDA",
+      "subject_name": "Theater and Dance",
+      "course_number": "80",
+      "section": "02",
+      "title": "Performance Practice",
+      "meetings": [
+        {
+          "days": "MTWR",
+          "time": "5:30 - 9:00 pm",
+          "room": ""
+        }
+      ],
+      "instructor": "Marciano Silva Dos Santos, Randy Reyes",
+      "open_seats": "41",
+      "max_enrollment": "50",
+      "crosslistings": [],
+      "seat_reservations": "",
+      "description": "Students are involved in production as actors or dancers, assistant choreographers or choreographers, assistant directors or directors, assistant designers or designers, dramaturgs and playwrights. Two credits awarded at the end of the semester. May be repeated for credit. Prerequisite(s): Permission of instructor required; please contact the Theater and Dance Department directly for audition and registration information",
+      "distribution_requirements": "",
+      "gen_ed_requirements": "",
+      "bookstore_url": "https://macalester.bncollege.com/webapp/wcs/stores/servlet/TBListView?cm_mmc=RI-_-8345-_-1-_-A&catalogId=10001&storeId=89536&termMapping=Y&courseXml=%3C?xml%20version=%271.0%27%20encoding=%27UTF-8%27?%3E%3Ctextbookorder%3E%3Ccourses%3E%3Ccourse%20term=%27202710%27%20dept=%20%27THDA%27%20num=%2780%27%20sect=%2702%27%20/%3E%3C/courses%3E%3C/textbookorder%3E"
     },
     {
       "crn": "10748",
@@ -18628,7 +18652,7 @@
         }
       ],
       "instructor": "Mina Kinukawa, Thomas Barrett, Wu Chen Khoo",
-      "open_seats": "50",
+      "open_seats": "45",
       "max_enrollment": "50",
       "crosslistings": [],
       "seat_reservations": "",
