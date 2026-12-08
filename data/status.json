@@ -1,21 +1,8 @@
 {
-  "last_run_at": "2026-12-02T01:34:40.901154+00:00",
+  "last_run_at": "2026-12-08T01:32:25.154039+00:00",
   "mode": "incremental",
   "terms_requested": 6,
-  "terms_written": 4,
-  "had_problems": true,
-  "problems": [
-    {
-      "term": "202710",
-      "label": "Fall 2026",
-      "type": "zero_result_failure",
-      "message": "got 0 sections but the existing snapshot has 773. Leaving the existing file and index entry untouched rather than overwriting good data with an empty result."
-    },
-    {
-      "term": "202730",
-      "label": "Spring 2027",
-      "type": "zero_result_failure",
-      "message": "got 0 sections but the existing snapshot has 738. Leaving the existing file and index entry untouched rather than overwriting good data with an empty result."
-    }
-  ]
+  "terms_written": 6,
+  "had_problems": false,
+  "problems": []
 }

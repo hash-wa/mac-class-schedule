@@ -1,7 +1,7 @@
 {
   "term_code": "202730",
   "term_label": "Spring 2027",
-  "scraped_at": "2026-12-01T01:23:22.476343+00:00",
+  "scraped_at": "2026-12-08T01:31:27.372897+00:00",
   "course_count": 738,
   "courses": [
     {
@@ -2889,7 +2889,7 @@
           "room": ""
         }
       ],
-      "instructor": "",
+      "instructor": "Murphi Williams",
       "open_seats": "2",
       "max_enrollment": "41",
       "crosslistings": [],
@@ -2913,7 +2913,7 @@
           "room": ""
         }
       ],
-      "instructor": "",
+      "instructor": "Murphi Williams",
       "open_seats": "0",
       "max_enrollment": "40",
       "crosslistings": [],
@@ -2937,7 +2937,7 @@
           "room": ""
         }
       ],
-      "instructor": "",
+      "instructor": "Murphi Williams",
       "open_seats": "0",
       "max_enrollment": "40",
       "crosslistings": [],
@@ -9481,7 +9481,7 @@
         }
       ],
       "instructor": "Kiarina Kordela",
-      "open_seats": "6",
+      "open_seats": "5",
       "max_enrollment": "15",
       "crosslistings": [
         "MCST 266-01 (30367)"
@@ -12142,7 +12142,7 @@
         }
       ],
       "instructor": "Kiarina Kordela",
-      "open_seats": "6",
+      "open_seats": "5",
       "max_enrollment": "15",
       "crosslistings": [
         "GERM 366-01 (30366)"
@@ -12469,7 +12469,7 @@
         }
       ],
       "instructor": "Victoria Malawey",
-      "open_seats": "17",
+      "open_seats": "16",
       "max_enrollment": "25",
       "crosslistings": [],
       "seat_reservations": "",
@@ -12854,7 +12854,7 @@
         }
       ],
       "instructor": "Amanda Evans",
-      "open_seats": "2",
+      "open_seats": "1",
       "max_enrollment": "20",
       "crosslistings": [],
       "seat_reservations": "",
@@ -15110,7 +15110,7 @@
         }
       ],
       "instructor": "Melina Singh",
-      "open_seats": "9",
+      "open_seats": "8",
       "max_enrollment": "32",
       "crosslistings": [],
       "seat_reservations": "",
