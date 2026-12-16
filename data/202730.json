@@ -1,7 +1,7 @@
 {
   "term_code": "202730",
   "term_label": "Spring 2027",
-  "scraped_at": "2026-12-09T03:25:43.836173+00:00",
+  "scraped_at": "2026-12-16T05:41:33.667477+00:00",
   "course_count": 738,
   "courses": [
     {
@@ -305,7 +305,7 @@
         }
       ],
       "instructor": "Karin Aguilar-San Juan",
-      "open_seats": "7",
+      "open_seats": "6",
       "max_enrollment": "20",
       "crosslistings": [
         "ASIA 283-01 (30008)",
@@ -1630,7 +1630,7 @@
         }
       ],
       "instructor": "Karin Aguilar-San Juan",
-      "open_seats": "7",
+      "open_seats": "6",
       "max_enrollment": "20",
       "crosslistings": [
         "AMST 281-01 (30007)",
@@ -5039,7 +5039,7 @@
         }
       ],
       "instructor": "Lian Duan",
-      "open_seats": "15",
+      "open_seats": "16",
       "max_enrollment": "25",
       "crosslistings": [],
       "seat_reservations": "",
@@ -6046,7 +6046,7 @@
         }
       ],
       "instructor": "Cristina Silva Gleason",
-      "open_seats": "0",
+      "open_seats": "1",
       "max_enrollment": "24",
       "crosslistings": [
         "PSYC 220-01 (30222)"
@@ -6513,7 +6513,7 @@
         }
       ],
       "instructor": "Matt Burgess",
-      "open_seats": "0",
+      "open_seats": "1",
       "max_enrollment": "16",
       "crosslistings": [],
       "seat_reservations": "",
@@ -9481,7 +9481,7 @@
         }
       ],
       "instructor": "Kiarina Kordela",
-      "open_seats": "5",
+      "open_seats": "6",
       "max_enrollment": "15",
       "crosslistings": [
         "MCST 266-01 (30367)"
@@ -11924,7 +11924,7 @@
         }
       ],
       "instructor": "Yariana Diaz",
-      "open_seats": "7",
+      "open_seats": "6",
       "max_enrollment": "20",
       "crosslistings": [],
       "seat_reservations": "",
@@ -12073,7 +12073,7 @@
       "crosslistings": [],
       "seat_reservations": "",
       "description": "How is culture determined by the material conditions of its production and circulation? In what ways do communication technologies shape the expressive possibilities of the \"content\" they contain? How is what we say a product of how we choose to say it? These questions, often described as inquiry into relationships between form and content, are central to the field of media studies. This class will provide an introduction to this field through critical analysis of two thousand years of communication technology, examining media forms including: oral culture, the written and printed word, photography, cinema, wireless signals, broadcasting, and digital networks. We will examine how analysis of media intersects with questions of race, class, indigeneity, gender, sexual orientation, and colonialism; and we will study concepts such as technopolitics, the public sphere, cybernetics, semiotics, technological determinism, affect, and aura. Readings will include texts by key figures in the field such as Walter Benjamin, Marshall McLuhan, Stuart Hall, Raymond Williams, Laura Mulvey, Susan Leigh-Star, Wendy Chun, and Armond Towns. Students will dilate their understanding of this field beyond \"the media\" which often simply signifies media industries, to include the broader concept of mediation itself. In so doing, we will consider media theory itself as a medium, and will speculate about how form/content framings shape our understanding of society and culture.",
-      "distribution_requirements": "",
+      "distribution_requirements": "Humanities",
       "gen_ed_requirements": "",
       "bookstore_url": "https://macalester.bncollege.com/webapp/wcs/stores/servlet/TBListView?cm_mmc=RI-_-8345-_-1-_-A&catalogId=10001&storeId=89536&termMapping=Y&courseXml=%3C?xml%20version=%271.0%27%20encoding=%27UTF-8%27?%3E%3Ctextbookorder%3E%3Ccourses%3E%3Ccourse%20term=%27202730%27%20dept=%20%27MCST%27%20num=%27194%27%20sect=%2701%27%20/%3E%3C/courses%3E%3C/textbookorder%3E"
     },
@@ -12142,7 +12142,7 @@
         }
       ],
       "instructor": "Kiarina Kordela",
-      "open_seats": "5",
+      "open_seats": "6",
       "max_enrollment": "15",
       "crosslistings": [
         "GERM 366-01 (30366)"
@@ -12196,7 +12196,7 @@
         }
       ],
       "instructor": "Karin Aguilar-San Juan",
-      "open_seats": "7",
+      "open_seats": "6",
       "max_enrollment": "20",
       "crosslistings": [
         "AMST 281-01 (30007)",
@@ -12254,7 +12254,7 @@
       ],
       "seat_reservations": "",
       "description": "Off-the-grid usually connotes freedom and autonomy, as well as withdrawal from infrastructural dependency and the strictures governing modern life. But the status of being off-the-grid is experienced differently depending on one’s subject position. For some, being off-the-grid is typically framed as technological liberation: mobility, ecological self-sufficiency, shedding social obligation, and sovereignty over one’s private property. For various marginalized populations however, being off-the-grid can mean being on the wrong side of various so-called “digital divides”: lacking connectivity or access to necessary tools. In all cases, the digital often figures prominently, and in this class we will examine how digitality mediates off-the-grid narratives, with fantasies around off-grid infrastructure often seen as central to our understanding of digital technology. We will read texts in media studies, urban studies, and critical theory among other fields – to explore how the grid hails different subjects differently and to consider techniques for getting off grids in the contexts of surveillance, race, ecological living, gender, and communication networks. We will see how the digital and the off-the-grid are often presented as oppositional, yet function as co-constitutive socio-cultural ideas. Even though we often understand the digital as a highly gridded mode, we will see that it nonetheless frequently enables off-grid or post-grid ways of being. The class will include hands-on coursework, including experiments with circuit building, critical making, non-screen interfaces, alternative power sources, and wireless communications.",
-      "distribution_requirements": "",
+      "distribution_requirements": "Humanities",
       "gen_ed_requirements": "",
       "bookstore_url": "https://macalester.bncollege.com/webapp/wcs/stores/servlet/TBListView?cm_mmc=RI-_-8345-_-1-_-A&catalogId=10001&storeId=89536&termMapping=Y&courseXml=%3C?xml%20version=%271.0%27%20encoding=%27UTF-8%27?%3E%3Ctextbookorder%3E%3Ccourses%3E%3Ccourse%20term=%27202730%27%20dept=%20%27MCST%27%20num=%27294%27%20sect=%2703%27%20/%3E%3C/courses%3E%3C/textbookorder%3E"
     },
@@ -12902,7 +12902,7 @@
         }
       ],
       "instructor": "Bixin Guo",
-      "open_seats": "4",
+      "open_seats": "3",
       "max_enrollment": "20",
       "crosslistings": [],
       "seat_reservations": "",
@@ -13048,7 +13048,7 @@
         }
       ],
       "instructor": "Bixin Guo",
-      "open_seats": "9",
+      "open_seats": "8",
       "max_enrollment": "20",
       "crosslistings": [],
       "seat_reservations": "",
@@ -14326,7 +14326,7 @@
         }
       ],
       "instructor": "Sheharyar Imran",
-      "open_seats": "2",
+      "open_seats": "3",
       "max_enrollment": "20",
       "crosslistings": [],
       "seat_reservations": "",
@@ -14502,7 +14502,7 @@
         }
       ],
       "instructor": "Andrew Latham",
-      "open_seats": "2",
+      "open_seats": "1",
       "max_enrollment": "20",
       "crosslistings": [],
       "seat_reservations": "",
@@ -14940,7 +14940,7 @@
         }
       ],
       "instructor": "Cristina Silva Gleason",
-      "open_seats": "0",
+      "open_seats": "1",
       "max_enrollment": "24",
       "crosslistings": [
         "EDUC 220-01 (30221)"
