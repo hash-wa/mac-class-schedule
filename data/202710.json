@@ -1,7 +1,7 @@
 {
   "term_code": "202710",
   "term_label": "Fall 2026",
-  "scraped_at": "2026-12-16T05:40:59.753198+00:00",
+  "scraped_at": "2026-12-17T05:00:37.247081+00:00",
   "course_count": 773,
   "courses": [
     {
@@ -13339,7 +13339,7 @@
         }
       ],
       "instructor": "Peter Hennig",
-      "open_seats": "16",
+      "open_seats": "17",
       "max_enrollment": "30",
       "crosslistings": [],
       "seat_reservations": "",

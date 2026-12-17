@@ -1,7 +1,7 @@
 {
   "term_code": "202730",
   "term_label": "Spring 2027",
-  "scraped_at": "2026-12-16T05:41:33.667477+00:00",
+  "scraped_at": "2026-12-17T05:01:13.996271+00:00",
   "course_count": 738,
   "courses": [
     {
@@ -11750,7 +11750,7 @@
         }
       ],
       "instructor": "Dave Ehren",
-      "open_seats": "2",
+      "open_seats": "3",
       "max_enrollment": "20",
       "crosslistings": [],
       "seat_reservations": "",
@@ -16392,7 +16392,7 @@
         }
       ],
       "instructor": "Fernanda Bartolomei-Merlin",
-      "open_seats": "4",
+      "open_seats": "5",
       "max_enrollment": "20",
       "crosslistings": [],
       "seat_reservations": "",
