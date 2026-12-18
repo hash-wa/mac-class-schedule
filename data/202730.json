@@ -1,7 +1,7 @@
 {
   "term_code": "202730",
   "term_label": "Spring 2027",
-  "scraped_at": "2026-12-17T05:01:13.996271+00:00",
+  "scraped_at": "2026-12-18T04:27:28.679583+00:00",
   "course_count": 738,
   "courses": [
     {
@@ -9409,7 +9409,7 @@
         }
       ],
       "instructor": "Ross Shields",
-      "open_seats": "0",
+      "open_seats": "-1",
       "max_enrollment": "10",
       "crosslistings": [],
       "seat_reservations": "",
@@ -9457,7 +9457,7 @@
         }
       ],
       "instructor": "Francesca Caligiuri Shields",
-      "open_seats": "8",
+      "open_seats": "7",
       "max_enrollment": "12",
       "crosslistings": [],
       "seat_reservations": "",
