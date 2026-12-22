@@ -1,7 +1,7 @@
 {
   "term_code": "202730",
   "term_label": "Spring 2027",
-  "scraped_at": "2026-12-21T04:35:06.555296+00:00",
+  "scraped_at": "2026-12-22T00:11:20.197657+00:00",
   "course_count": 738,
   "courses": [
     {
@@ -641,7 +641,7 @@
         }
       ],
       "instructor": "Arjun Guneratne",
-      "open_seats": "0",
+      "open_seats": "1",
       "max_enrollment": "14",
       "crosslistings": [],
       "seat_reservations": "",
@@ -861,7 +861,7 @@
         }
       ],
       "instructor": "Lucia Hulsether",
-      "open_seats": "6",
+      "open_seats": "7",
       "max_enrollment": "12",
       "crosslistings": [
         "RELI 394-01 (30860)"
@@ -4223,7 +4223,7 @@
         }
       ],
       "instructor": "Geoffrey Gorham",
-      "open_seats": "0",
+      "open_seats": "1",
       "max_enrollment": "20",
       "crosslistings": [
         "PHIL 200-01 (30504)"
@@ -4793,7 +4793,7 @@
         }
       ],
       "instructor": "Lauren Milne",
-      "open_seats": "0",
+      "open_seats": "1",
       "max_enrollment": "24",
       "crosslistings": [
         "STAT 112-03 (30172)"
@@ -5013,7 +5013,7 @@
         }
       ],
       "instructor": "Amin Alhashim",
-      "open_seats": "0",
+      "open_seats": "1",
       "max_enrollment": "20",
       "crosslistings": [
         "STAT 212-01 (30184)"
@@ -5383,7 +5383,7 @@
         }
       ],
       "instructor": "Bridgit Jordan",
-      "open_seats": "1",
+      "open_seats": "2",
       "max_enrollment": "25",
       "crosslistings": [],
       "seat_reservations": "",
@@ -5626,7 +5626,7 @@
         }
       ],
       "instructor": "Ioannis Koutsonikolis",
-      "open_seats": "1",
+      "open_seats": "2",
       "max_enrollment": "25",
       "crosslistings": [],
       "seat_reservations": "",
@@ -5722,7 +5722,7 @@
         }
       ],
       "instructor": "Joe Anderson",
-      "open_seats": "1",
+      "open_seats": "2",
       "max_enrollment": "25",
       "crosslistings": [],
       "seat_reservations": "",
@@ -5746,7 +5746,7 @@
         }
       ],
       "instructor": "Joe Anderson",
-      "open_seats": "0",
+      "open_seats": "1",
       "max_enrollment": "25",
       "crosslistings": [],
       "seat_reservations": "",
@@ -6245,7 +6245,7 @@
         }
       ],
       "instructor": "Rachel Gold",
-      "open_seats": "4",
+      "open_seats": "5",
       "max_enrollment": "20",
       "crosslistings": [
         "WGSS 294-02 (30230)"
@@ -6779,7 +6779,7 @@
         }
       ],
       "instructor": "Penelope Geng",
-      "open_seats": "5",
+      "open_seats": "6",
       "max_enrollment": "16",
       "crosslistings": [],
       "seat_reservations": "",
@@ -9381,7 +9381,7 @@
         }
       ],
       "instructor": "Kiarina Kordela",
-      "open_seats": "0",
+      "open_seats": "1",
       "max_enrollment": "38",
       "crosslistings": [
         "MCST 278-01 (30359)",
@@ -10036,7 +10036,7 @@
         }
       ],
       "instructor": "Ginny Moran",
-      "open_seats": "0",
+      "open_seats": "1",
       "max_enrollment": "20",
       "crosslistings": [],
       "seat_reservations": "",
@@ -10204,7 +10204,7 @@
         }
       ],
       "instructor": "James von Geldern",
-      "open_seats": "0",
+      "open_seats": "1",
       "max_enrollment": "24",
       "crosslistings": [],
       "seat_reservations": "",
@@ -12168,7 +12168,7 @@
         }
       ],
       "instructor": "Kiarina Kordela",
-      "open_seats": "0",
+      "open_seats": "1",
       "max_enrollment": "38",
       "crosslistings": [
         "GERM 278-01 (30358)",
@@ -12998,7 +12998,7 @@
         }
       ],
       "instructor": "Geoffrey Gorham",
-      "open_seats": "0",
+      "open_seats": "1",
       "max_enrollment": "20",
       "crosslistings": [
         "CLAS 200-01 (30505)"
@@ -13216,7 +13216,7 @@
         }
       ],
       "instructor": "Sara Augustin",
-      "open_seats": "0",
+      "open_seats": "1",
       "max_enrollment": "20",
       "crosslistings": [],
       "seat_reservations": "",
@@ -14398,7 +14398,7 @@
         }
       ],
       "instructor": "Kiarina Kordela",
-      "open_seats": "0",
+      "open_seats": "1",
       "max_enrollment": "38",
       "crosslistings": [
         "GERM 278-01 (30358)",
@@ -15086,7 +15086,7 @@
         }
       ],
       "instructor": "Brian Rood",
-      "open_seats": "0",
+      "open_seats": "1",
       "max_enrollment": "32",
       "crosslistings": [],
       "seat_reservations": "",
@@ -15749,7 +15749,7 @@
         }
       ],
       "instructor": "Kiarina Kordela",
-      "open_seats": "0",
+      "open_seats": "1",
       "max_enrollment": "38",
       "crosslistings": [
         "GERM 278-01 (30358)",
@@ -15853,7 +15853,7 @@
         }
       ],
       "instructor": "Lucia Hulsether",
-      "open_seats": "6",
+      "open_seats": "7",
       "max_enrollment": "12",
       "crosslistings": [
         "ANTH 394-04 (30861)"
@@ -16963,7 +16963,7 @@
         }
       ],
       "instructor": "Lauren Milne",
-      "open_seats": "0",
+      "open_seats": "1",
       "max_enrollment": "24",
       "crosslistings": [
         "COMP 112-03 (30171)"
@@ -17109,7 +17109,7 @@
         }
       ],
       "instructor": "Amin Alhashim",
-      "open_seats": "0",
+      "open_seats": "1",
       "max_enrollment": "20",
       "crosslistings": [
         "COMP 212-01 (30183)"
@@ -17135,7 +17135,7 @@
         }
       ],
       "instructor": "Alicia Johnson",
-      "open_seats": "0",
+      "open_seats": "1",
       "max_enrollment": "20",
       "crosslistings": [],
       "seat_reservations": "",
@@ -18017,7 +18017,7 @@
         }
       ],
       "instructor": "Rachel Gold",
-      "open_seats": "4",
+      "open_seats": "5",
       "max_enrollment": "20",
       "crosslistings": [
         "ENGL 105-01 (30229)"
