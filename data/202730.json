@@ -1,7 +1,7 @@
 {
   "term_code": "202730",
   "term_label": "Spring 2027",
-  "scraped_at": "2026-12-22T00:11:20.197657+00:00",
+  "scraped_at": "2026-12-23T05:12:07.690996+00:00",
   "course_count": 738,
   "courses": [
     {
@@ -19,7 +19,7 @@
         }
       ],
       "instructor": "Michael Prior",
-      "open_seats": "0",
+      "open_seats": "1",
       "max_enrollment": "20",
       "crosslistings": [
         "ENGL 113-01 (30711)"
@@ -147,7 +147,7 @@
         }
       ],
       "instructor": "Walter Greason",
-      "open_seats": "10",
+      "open_seats": "11",
       "max_enrollment": "20",
       "crosslistings": [
         "HIST 229-01 (30377)",
@@ -2866,7 +2866,7 @@
         }
       ],
       "instructor": "Kathryn Splan",
-      "open_seats": "0",
+      "open_seats": "1",
       "max_enrollment": "41",
       "crosslistings": [],
       "seat_reservations": "",
@@ -2938,7 +2938,7 @@
         }
       ],
       "instructor": "Murphi Williams",
-      "open_seats": "0",
+      "open_seats": "1",
       "max_enrollment": "40",
       "crosslistings": [],
       "seat_reservations": "",
@@ -2986,7 +2986,7 @@
         }
       ],
       "instructor": "Isabella Nimm, Marc Rodwogin",
-      "open_seats": "0",
+      "open_seats": "1",
       "max_enrollment": "36",
       "crosslistings": [],
       "seat_reservations": "",
@@ -3058,7 +3058,7 @@
         }
       ],
       "instructor": "Isabella Nimm",
-      "open_seats": "0",
+      "open_seats": "1",
       "max_enrollment": "18",
       "crosslistings": [],
       "seat_reservations": "",
@@ -4963,7 +4963,7 @@
         }
       ],
       "instructor": "Shilad Sen",
-      "open_seats": "2",
+      "open_seats": "3",
       "max_enrollment": "20",
       "crosslistings": [],
       "seat_reservations": "",
@@ -5479,7 +5479,7 @@
         }
       ],
       "instructor": "Alexander Von Hafften",
-      "open_seats": "7",
+      "open_seats": "8",
       "max_enrollment": "25",
       "crosslistings": [],
       "seat_reservations": "",
@@ -5698,7 +5698,7 @@
         }
       ],
       "instructor": "Mark Drozd",
-      "open_seats": "0",
+      "open_seats": "1",
       "max_enrollment": "25",
       "crosslistings": [],
       "seat_reservations": "",
@@ -6271,7 +6271,7 @@
         }
       ],
       "instructor": "Michael Prior",
-      "open_seats": "0",
+      "open_seats": "1",
       "max_enrollment": "20",
       "crosslistings": [
         "AMST 113-01 (30712)"
@@ -9709,7 +9709,7 @@
         }
       ],
       "instructor": "Walter Greason",
-      "open_seats": "10",
+      "open_seats": "11",
       "max_enrollment": "20",
       "crosslistings": [
         "AMST 229-01 (30378)",
@@ -12950,7 +12950,7 @@
         }
       ],
       "instructor": "Amy Ihlan",
-      "open_seats": "1",
+      "open_seats": "2",
       "max_enrollment": "20",
       "crosslistings": [],
       "seat_reservations": "",
@@ -12974,7 +12974,7 @@
         }
       ],
       "instructor": "Amy Ihlan",
-      "open_seats": "1",
+      "open_seats": "2",
       "max_enrollment": "20",
       "crosslistings": [],
       "seat_reservations": "",
@@ -14502,7 +14502,7 @@
         }
       ],
       "instructor": "Andrew Latham",
-      "open_seats": "1",
+      "open_seats": "2",
       "max_enrollment": "20",
       "crosslistings": [],
       "seat_reservations": "",
@@ -15520,7 +15520,7 @@
         }
       ],
       "instructor": "Ahoo Najafian",
-      "open_seats": "6",
+      "open_seats": "7",
       "max_enrollment": "20",
       "crosslistings": [],
       "seat_reservations": "",
@@ -16416,7 +16416,7 @@
         }
       ],
       "instructor": "Daniel Coral Reyes",
-      "open_seats": "2",
+      "open_seats": "3",
       "max_enrollment": "20",
       "crosslistings": [],
       "seat_reservations": "",
@@ -17911,7 +17911,7 @@
         }
       ],
       "instructor": "Walter Greason",
-      "open_seats": "10",
+      "open_seats": "11",
       "max_enrollment": "20",
       "crosslistings": [
         "HIST 229-01 (30377)",
